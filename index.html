@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff3f5">
+<title>Our Little Universe — For Alekhya</title>
+<style>
+:root{--rose:#e85d75;--deep:#7b2946;--cream:#fff8f3;--pink:#ffe5eb;--ink:#452b37;--gold:#d6a65d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:13px 6%;background:#fff8f3eF;backdrop-filter:blur(12px);border-bottom:1px solid #f3dce2}.brand{font-size:19px;color:var(--deep);font-weight:bold}.nav a{color:var(--deep);text-decoration:none;font:13px Arial;margin-left:17px}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff 0 4%,transparent 28%),linear-gradient(135deg,#ffe8ed,#fff6ee 55%,#fbe2e8)}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#e98ca0;opacity:.25;font-size:140px;animation:float 7s ease-in-out infinite}.hero:before{left:7%;top:12%}.hero:after{right:8%;bottom:10%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-22px) rotate(12deg)}}
+.hero-inner{max-width:760px;position:relative;z-index:1}.eyebrow{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--rose)}h1{font-size:clamp(46px,9vw,88px);line-height:.98;margin:18px 0;color:var(--deep);font-weight:normal}.hero p{font-size:20px;line-height:1.6;max-width:590px;margin:20px auto 28px}.pill{display:inline-block;background:#fff;border:1px solid #f1cbd5;border-radius:40px;padding:10px 18px;color:var(--deep);font:13px Arial}.btn{border:0;border-radius:30px;padding:14px 24px;background:var(--rose);color:white;box-shadow:0 8px 22px #e85d7540}.btn:hover{transform:translateY(-2px)}
+section{padding:78px 7%;scroll-margin-top:70px}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head .eyebrow{margin-bottom:10px}.section-head h2{font-size:clamp(32px,5vw,48px);font-weight:normal;color:var(--deep);margin:8px 0}.section-head p{font-size:17px;line-height:1.6;color:#765a66}
+.memories{background:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:auto}.card{background:#fff9f6;border:1px solid #f3dfe3;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px #70283a0b}.art{height:230px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(150deg,#d8f0df,#fff0dc)}.art.temple{background:linear-gradient(150deg,#ffe5c9,#fff3e6)}.art.park{background:linear-gradient(150deg,#d8efdc,#eaf7e9)}.memory-gif{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}.card:hover .memory-gif{transform:scale(1.04)}.scene{font-size:75px;filter:drop-shadow(0 8px 8px #55334422);animation:bob 4s ease-in-out infinite}.scene small{font-size:45px}@keyframes bob{50%{transform:translateY(-9px)}}.sun{position:absolute;width:65px;height:65px;border-radius:50%;background:#ffe29b;right:25px;top:20px;box-shadow:0 0 35px #ffe29b99}.card-body{padding:22px}.card h3{margin:0 0 9px;color:var(--deep);font-size:24px}.card p{line-height:1.55;color:#765d68;margin:0}.tag{font:11px Arial;letter-spacing:1px;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+.camera{background:linear-gradient(130deg,#fff0f2,#fff9f1)}.camera-box{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.camera-art{min-height:300px;overflow:hidden}.camera-gif{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:28px;display:block}.camera-art{min-height:300px;border-radius:28px;background:linear-gradient(145deg,#f8cbd5,#fcebd7);display:grid;place-items:center;font-size:90px;position:relative}.camera-art span{position:absolute;font-size:26px;right:17%;top:18%}.camera-copy h2{font-size:40px;font-weight:normal;color:var(--deep)}.camera-copy p{font-size:17px;line-height:1.7;color:#765d68}
+.reasons{background:#fff}.reason-grid{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.reason{padding:19px 20px;border-radius:15px;background:#fff5f6;border:1px solid #f7dce3;font-size:16px}.reason b{color:var(--rose);margin-right:10px}
+.letter{background:linear-gradient(140deg,#7b2946,#a94362);color:#fff;text-align:center}.letter .section-head h2,.letter .section-head p{color:white}.envelope{max-width:650px;margin:auto;background:#fff9f3;color:var(--deep);padding:35px;border-radius:22px;box-shadow:0 20px 50px #310e1d44}.envelope p{font-size:18px;line-height:1.8}.reveal{display:none;margin-top:18px}.reveal.show{display:block;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:30px 15px;color:#916d7b;font:13px Arial;background:#fff8f3}.music{position:fixed;right:18px;bottom:18px;z-index:11;border:0;background:#fff;color:var(--deep);border-radius:50px;padding:12px 16px;box-shadow:0 5px 20px #53233822}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.camera-box{grid-template-columns:1fr}.reason-grid{grid-template-columns:1fr}.nav a{margin-left:9px;font-size:11px}.brand{font-size:16px}.art{height:190px}section{padding:60px 6%}.camera-copy{text-align:center}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="brand">♡ Our Little Universe</div><div><a href="#memories">Memories</a><a href="#reasons">Reasons</a><a href="#letter">Letter</a></div></nav>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A little world made just for you</div>
+  <h1>For Alekhya<span style="color:var(--rose)"> ♡</span></h1>
+  <p>Eleven months of little moments, big smiles, peaceful prayers and beautiful memories. This tiny universe is my gift to you.</p>
+  <div class="pill">11 months together · and many more stories to come</div><br><br>
+  <a href="#memories"><button class="btn">Open our memories ♡</button></a>
+ </div>
+</header>
+<section class="memories" id="memories">
+ <div class="section-head"><div class="eyebrow">Our little adventures</div><h2>Places feel special with you</h2><p>Six lovely chapters from the time we spent together. Now with gently animated memory scenes, made with a little imagination and lots of love.</p></div>
+ <div class="grid">
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/zoo.gif" alt="Animated zoo memory"></div><div class="card-body"><div class="tag">Memory no. 01</div><h3>Our Zoo Adventure</h3><p>A day full of curious eyes, little discoveries and moments I wish I could pause forever.</p></div></article>
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/temple.gif" alt="Animated temple visit memory"></div><div class="card-body"><div class="tag">Memory no. 02</div><h3>Our Temple Visit</h3><p>A peaceful moment together. May our journey always be filled with kindness, strength and blessings.</p></div></article>
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/park.gif" alt="Animated park memory"></div><div class="card-body"><div class="tag">Memory no. 03</div><h3>Our Park Moments</h3><p>Fresh air, long walks and simple conversations. My favourite place is wherever you are.</p></div></article>
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/night.gif" alt="Animated late-night talks memory"></div><div class="card-body"><div class="tag">Memory no. 04</div><h3>Our Late-Night Talks</h3><p>When the world gets quiet, our conversations make the night feel warm. I never run out of things to talk about with you.</p></div></article>
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/food.gif" alt="Animated food street memory"></div><div class="card-body"><div class="tag">Memory no. 05</div><h3>Our Food Street Stops</h3><p>Trying tasty treats, sharing bites and choosing what to eat next — every food stop becomes a happy little memory with you.</p></div></article>
+  <article class="card"><div class="art"><img class="memory-gif" src="assets/bike.gif" alt="Animated bike ride memory"></div><div class="card-body"><div class="tag">Memory no. 06</div><h3>Our Bike Rides</h3><p>Little rides, open roads and the joy of being together. The destination matters less when the company is this special.</p></div></article>
+ </div>
+</section>
+<section class="camera" id="camera">
+ <div class="camera-box"><div class="camera-art"><img class="camera-gif" src="assets/camera.gif" alt="Animated photographer memory"></div><div class="camera-copy"><div class="eyebrow">Behind the camera</div><h2>The day you became my photographer</h2><p>You took my pictures and videos that day, and somehow made ordinary seconds feel worth keeping. This little scene is my imagined tribute to the way you captured those moments.</p><p style="color:var(--rose)">“Maybe you were holding the camera, but you were the best part of every frame.”</p></div></div>
+</section>
+<section class="reasons" id="reasons"><div class="section-head"><div class="eyebrow">A little list for you</div><h2>11 reasons I love having you in my life</h2><p>Eleven months, eleven little reminders. And this list can keep growing.</p></div>
+ <div class="reason-grid">
+  <div class="reason"><b>01</b> Your smile makes an ordinary day brighter.</div><div class="reason"><b>02</b> You make simple moments feel special.</div>
+  <div class="reason"><b>03</b> I love the way we laugh together.</div><div class="reason"><b>04</b> You give me memories I want to keep.</div>
+  <div class="reason"><b>05</b> I enjoy discovering new places with you.</div><div class="reason"><b>06</b> Your little gestures mean a lot to me.</div>
+  <div class="reason"><b>07</b> I can be myself around you.</div><div class="reason"><b>08</b> Even quiet moments feel beautiful with you.</div>
+  <div class="reason"><b>09</b> You make me look forward to tomorrow.</div><div class="reason"><b>10</b> Our story is uniquely ours.</div>
+  <div class="reason"><b>11</b> Because being with you is a gift in itself. ♡</div>
+ </div>
+</section>
+<section class="letter" id="letter"><div class="section-head"><div class="eyebrow" style="color:#ffd7df">One last little surprise</div><h2>A letter for Alekhya</h2><p>Tap the button when you're ready.</p></div>
+ <div class="envelope"><div style="font-size:42px">💌</div><h3>To my favourite person</h3><button class="btn" id="openLetter">Open my letter</button><div class="reveal" id="letterText"><p>Dear Alekhya,</p><p>These eleven months have given me moments I will always carry with me — our zoo adventure, our temple visit, our park time, and the pictures and videos you took of me. They may look like little things, but they mean so much to me.</p><p>Thank you for being part of my story. I hope we keep making memories, learning together and finding new reasons to smile.</p><p>With lots of love,<br><b>Yours ♡</b></p></div></div>
+</section>
+<footer>Made with love, just for Alekhya ♡<br><span style="font-size:11px">Our Little Universe · 11 months and counting</span></footer>
+<audio id="giftAudio" preload="metadata" src="assets/alekhya_audio.mpeg"></audio>
+<button class="music" id="musicBtn" aria-label="Play or pause the song">♫ Play our song</button>
+<script>
+document.getElementById('openLetter').addEventListener('click',()=>{document.getElementById('letterText').classList.toggle('show');document.getElementById('openLetter').textContent=document.getElementById('letterText').classList.contains('show')?'Close letter':'Open my letter'});
+const giftAudio=document.getElementById('giftAudio');
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{
+ try{
+  if(giftAudio.paused){await giftAudio.play();musicBtn.textContent='♫ Pause our song'}
+  else{giftAudio.pause();musicBtn.textContent='♫ Play our song'}
+ }catch(error){musicBtn.textContent='♫ Tap to play again'}
+});
+giftAudio.addEventListener('ended',()=>{musicBtn.textContent='♫ Play our song'});
+
+</script>
+</body></html>
